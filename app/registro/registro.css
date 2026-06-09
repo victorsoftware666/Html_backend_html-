@@ -1,0 +1,117 @@
+/* Fundo da página */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Container principal */
+.login-container {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card do formulário */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+
+  background-color: #ffffff;
+  padding: 40px;
+
+  border-radius: 16px;
+
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+
+  text-align: center;
+}
+
+/* Título */
+.login-card h1 {
+  margin-bottom: 30px;
+
+  color: #0f172a;
+
+  font-size: 28px;
+}
+
+/* Espaçamento dos inputs */
+.input-group {
+  margin-bottom: 20px;
+}
+
+/* Campos */
+.input-field {
+  width: 100%;
+
+  padding: 14px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  outline: none;
+
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+/* Efeito ao clicar */
+.input-field:focus {
+  border-color: #2563eb;
+
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.3);
+}
+
+/* Botão */
+.btn-login {
+  width: 100%;
+
+  padding: 14px;
+
+  background-color: #2563eb;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Hover do botão */
+.btn-login:hover {
+  background-color: #1d4ed8;
+}
+
+/* Texto inferior */
+.footer-link {
+  margin-top: 20px;
+
+  font-size: 14px;
+
+  color: #475569;
+}
+
+/* Link */
+.footer-link a {
+  color: #2563eb;
+
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hover do link */
+.footer-link a:hover {
+  text-decoration: underline;
+}

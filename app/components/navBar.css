@@ -1,0 +1,46 @@
+nav{
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 20px;
+  padding-block: 18px;
+}
+
+.group-links{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+}
+
+h2, a{
+  color: white;
+}
+
+.ButtonLogOut{
+  align-items: center;
+  color: black;
+  cursor: pointer;
+  background-color:white;
+  width: 150px;
+  height: 35px;
+  border-radius: 7px;
+  transition: background-color;
+  transition-duration: 0.4s;
+  transition-timing-function: ease-in-out;
+  border: none;
+}
+.ButtonLogOut:hover{
+  align-items: center;
+    background-color: blue;
+    color: white;
+    transform: scale(1);
+    width: 175px;
+    height: 40px;
+}
+
+.Name{
+  color: aqua;
+}
+
